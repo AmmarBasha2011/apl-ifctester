@@ -3,7 +3,7 @@
  "package": "ifctester",
  "version": "1.0.0",
  "title": "مكتبة ifctester للغة APL",
- "description": "مكتبة ifctester للغة APL. كلمات عربية للغة APL تلف حزمة ifctester.",
+ "description": "تدقيق نماذج IFC بأسماء عربية: تقارير BCF بالعناصر المخالفة وحفظها.",
  "entry": "ifctester_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
